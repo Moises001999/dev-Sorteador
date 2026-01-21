@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=roboto:wght@400;700&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'roboto', sans-serif;
+   
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-self: center;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+video {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1;
+}
+
+main  {
+    background: #747479;
+    border-radius: 10px;
+    width: 850px;
+    margin: 0 auto;
+    padding: 44px 24px 23px;
+    height: 900px;
+    opacity: 0.8;
+    margin-top: 97px;
+    border: 1px solid #06be16;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+h1{
+    font-style: normal;
+    font-weight: 900;
+    font-size: 58px;
+    line-height: 56px;
+    color: #030303;
+    text-align: center;
+    margin-top: 60px;
+}
+.input-result {
+    margin-top: 30px;
+    display: block;
+    text-align: center;
+    font-size: 48px;
+    font-weight: 700;
+    color: #000000;
+    border-radius:100px;
+    height: 300px;
+    width: 200px;
+    border: 1px solid #06be16;
+}
+
+h2 {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 42px;
+    line-height: 38px;
+    color: #f50606;
+    text-align: center;
+    margin-top: 126px;
+    margin-bottom:140px;
+}
+
+input {
+
+
+    background: #ffffff;
+    border: 1px solid rgba (255, 255, 255, 02);
+    border-radius: 15px;
+    height: 74px;
+    width: 342px;
+    padding-left: 25px;
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 47px;
+    color: #0c0c0c;
+    opacity: 0.9;
+  
+
+}
+
+input::placeholder {
+    color: #000000;
+    font-size: 40px;
+    line-height: 37px;
+    font-weight: 300;
+}
+
+.input-min {
+    margin-right: 62px;
+}
+
+
+
+button {
+    background: #add813;
+    box-shadow: 0px 18px 40px rgba(174, 195, 70, 0.35);
+    border-radius: 10px;
+    width: 342px;
+    height: 72px;
+    color: #ffffff;
+    font-size: 46px;
+    font-weight: 700;
+    margin-top: 80px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover{
+opacity: 0.8;
+
+}
+
+button:active {
+    opacity: 0.8;
+}
